@@ -1,6 +1,6 @@
 [简体中文](README.md) ｜ [繁體中文](README.zh-Hant.md) ｜ [English](README.en.md) ｜ **日本語**
 
-> **Android 直装版**：[android-xinganhua](https://github.com/SiqYin/android-xinganhua) —— Fcitx5 for Android（小企鹅输入法）に西安方言の 2 方案を組み込んだパッケージです。本体と Rime プラグインを入れれば、設定ファイルを手動で読み込まずにそのまま利用できます。
+> **独立単体 Android パッケージ**：[**蒹葭西安方言入力法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release ダウンロード](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）—— 独自パッケージ名（`io.github.siqyin.jianjia`）で IME 本体と事前コンパイル済みの南郊音・城区音辞書を 1 本の APK に統合し、導入後そのまま入力できる直装版です。本体＋プラグイン分離版は [android-xinganhua](https://github.com/SiqYin/android-xinganhua) をご参照ください。
 
 # 西安方言入力方案 · xinganhua-fuvufa
 
@@ -267,7 +267,7 @@ tools/chengqyu.ipa對照.tsv    城区音 IPA 対照表
 tools/chengqyu.詳注.tsv       城区音詳注表
 ```
 
-導入時は 6 つの `.yaml` ファイルを Rime のユーザーフォルダへ配置し、`default.custom.yaml` の `schema_list` に `chengqyu` と `nanjiao` を追記して再デプロイしてください。
+Android 端末では事前ビルド済みの独立単体 APK [**蒹葭西安方言入力法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）または本体・プラグイン分離版の [android-xinganhua](https://github.com/SiqYin/android-xinganhua) をそのまま導入できます。PC 版等の導入時は 6 つの `.yaml` ファイルを Rime のユーザーフォルダへ配置し、`default.custom.yaml` の `schema_list` に `chengqyu` と `nanjiao` を追記して再デプロイしてください。
 
 ---
 
@@ -297,6 +297,7 @@ tools/chengqyu.詳注.tsv       城区音詳注表
 - [西安話資料](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E8%A5%BF%E5%AE%89.tsv)・[渭南話資料](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E6%B8%AD%E5%8D%97.tsv)・[華県話資料](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E5%8D%8E%E5%8E%BF.tsv)・[臨潼話資料](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E4%B8%B4%E6%BD%BC%E6%96%B9%E8%A8%80%E8%AF%AD%E9%9F%B3%E7%A0%94%E7%A9%B6.tsv)（[osfans/MCPDict](https://github.com/osfans/MCPDict)）。西安話資料が城区音の原典で、残る三表は南郊音整理時の参照資料です。
 - **南郊話の字音**：既成の字表がないため、上記四資料を下敷きに知乎上の平舌・そり舌合流に関する議論を参照し、筆者本人および家族の発音と一字ずつ照合してまとめた**参考データ**です。
 - [wugniu_suwu](https://github.com/SiqYin/wugniu_suwu)・[bepemefeve_flypy](https://github.com/SiqYin/bepemefeve_flypy) —— スキーマ構成と図版書式の参考元。
+- [fcitx5-jianjia（蒹葭西安方言入力法）](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）・[android-xinganhua](https://github.com/SiqYin/android-xinganhua) —— Android 向け直装パッケージ；[xinganhua-ziyencaxin](https://github.com/SiqYin/xinganhua-ziyencaxin) —— Web 字音検索サイト。
 
 ---
 

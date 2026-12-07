@@ -1,6 +1,6 @@
 [简体中文](README.md) ｜ [繁體中文](README.zh-Hant.md) ｜ **English** ｜ [日本語](README.ja.md)
 
-> **Android package**: [android-xinganhua](https://github.com/SiqYin/android-xinganhua) bundles both Xi'an Rime schemes inside Fcitx5 for Android, so you can install the app and Rime plugin on your phone and type right away without importing files by hand.
+> **Standalone Android APK**: [**Jianjia Xi'an Input Method (`fcitx5-jianjia`)**](https://github.com/SiqYin/fcitx5-jianjia) ([Latest Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)) — a dedicated single-APK Android build (`io.github.siqyin.jianjia`) bundling the keyboard engine and precompiled southern-suburb / urban dictionaries for zero-config typing. For the two-APK (`app` + `Rime plugin`) package on the upstream package ID, see [android-xinganhua](https://github.com/SiqYin/android-xinganhua).
 
 # Xi'an Dialect Input Method · xinganhua-fuvufa
 
@@ -267,7 +267,7 @@ tools/chengqyu.ipa對照.tsv    urban syllable-to-IPA reference
 tools/chengqyu.詳注.tsv       urban character-gloss reference
 ```
 
-Copy the six `.yaml` files into your Rime user folder (`%APPDATA%\Rime` on Windows, `~/Library/Rime` on macOS, `~/.config/ibus/rime` or `~/.local/share/fcitx5/rime` on Linux), add `chengqyu` and `nanjiao` to `schema_list` in `default.custom.yaml`, and redeploy.
+On Android, you can install the standalone all-in-one [**Jianjia Xi'an Input Method (`fcitx5-jianjia`)**](https://github.com/SiqYin/fcitx5-jianjia) directly ([Latest Release APK](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)), or use the split package [android-xinganhua](https://github.com/SiqYin/android-xinganhua). For desktop Rime clients, copy the six `.yaml` files into your Rime user folder (`%APPDATA%\Rime` on Windows, `~/Library/Rime` on macOS, `~/.config/ibus/rime` or `~/.local/share/fcitx5/rime` on Linux), add `chengqyu` and `nanjiao` to `schema_list` in `default.custom.yaml`, and redeploy.
 
 ---
 
@@ -297,6 +297,7 @@ Run `node tools/ipa2pinyin.mjs /path/to/西安.tsv` from the repository root to 
 - [Xi'an table](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E8%A5%BF%E5%AE%89.tsv), [Weinan table](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E6%B8%AD%E5%8D%97.tsv), [Huaxian table](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E5%8D%8E%E5%8E%BF.tsv), and [Lintong table](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E4%B8%B4%E6%BD%BC%E6%96%B9%E8%A8%80%E8%AF%AD%E9%9F%B3%E7%A0%94%E7%A9%B6.tsv) from [osfans/MCPDict](https://github.com/osfans/MCPDict) (urban data source and southern references).
 - **Southern-suburb data**: No pre-existing table exists; compiled from the four MCPDict tables above alongside Zhihu discussions on suburban sibilant mergers and checked character by character against the author's family pronunciation — offered **for reference only**.
 - [wugniu_suwu](https://github.com/SiqYin/wugniu_suwu) and [bepemefeve_flypy](https://github.com/SiqYin/bepemefeve_flypy) for schema structure and figure layout conventions.
+- [fcitx5-jianjia (Jianjia Xi'an Input Method)](https://github.com/SiqYin/fcitx5-jianjia) ([Latest Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)) & [android-xinganhua](https://github.com/SiqYin/android-xinganhua) for Android distributions; [xinganhua-ziyencaxin](https://github.com/SiqYin/xinganhua-ziyencaxin) for the online character lookup site.
 
 ---
 

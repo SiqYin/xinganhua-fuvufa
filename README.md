@@ -1,6 +1,6 @@
 **简体中文** ｜ [繁體中文](README.zh-Hant.md) ｜ [English](README.en.md) ｜ [日本語](README.ja.md)
 
-> **安卓直装包**：[android-xinganhua](https://github.com/SiqYin/android-xinganhua) —— 将西安话方案直接编进 Fcitx5 for Android（小企鹅输入法）的安装包，手机装上本体与 Rime 插件即可开打，免去手动导入词库之烦。
+> **独立安卓安装包**：[**蒹葭西安话输入法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（[最新直装包下载](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）—— 现已推出专为西安话打造的独立单 APK 安卓安装包（包名 `io.github.siqyin.jianjia`），内置输入法引擎与预编译南郊音／城区音词库，装上即打、无需另装插件或首次部署。另亦提供本体＋Rime 插件分体直装版 [android-xinganhua](https://github.com/SiqYin/android-xinganhua)。
 
 # 西安话输入法 · xinganhua-fuvufa
 
@@ -272,7 +272,9 @@ tools/chengqyu.ipa對照.tsv    城区音逐音对照表
 tools/chengqyu.詳注.tsv       城区音逐字详注表
 ```
 
-安装步骤：
+安卓端也可直接使用开箱即用的独立安装包 [**蒹葭西安话输入法（fcitx5-jianjia）**](https://github.com/SiqYin/fcitx5-jianjia)（<https://github.com/SiqYin/fcitx5-jianjia/releases/latest>），或选用本体与插件分离打包的 [android-xinganhua](https://github.com/SiqYin/android-xinganhua)。
+
+桌面端／手动安装步骤：
 
 1. 将六个 `.yaml` 文件放进 Rime 用户目录（Windows 小狼毫 `%APPDATA%\Rime`、macOS 鼠须管 `~/Library/Rime`、Linux `~/.config/ibus/rime` 或 `~/.local/share/fcitx5/rime`）。
 2. 在 `default.custom.yaml` 的 `schema_list` 下挂上 `chengqyu` 与 `nanjiao`。
@@ -312,6 +314,7 @@ node tools/ipa2pinyin.mjs /path/to/西安.tsv
 - [西安话音档](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E8%A5%BF%E5%AE%89.tsv)、[渭南话音档](https://github.com/osfans/MCPDict/blob/master/tools/tables/data/%E6%B8%AD%E5%8D%97.tsv)、[华县话音档](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E5%8D%8E%E5%8E%BF.tsv)、[临潼话音档](https://github.com/osfans/MCPDict/blob/master/tools%2Ftables%2Fdata%2F%E4%B8%B4%E6%BD%BC%E6%96%B9%E8%A8%80%E8%AF%AD%E9%9F%B3%E7%A0%94%E7%A9%B6.tsv) —— 均出自 [osfans/MCPDict](https://github.com/osfans/MCPDict)；西安话音档即城区音字音来源，其余三档为南郊音整理参照。
 - **南郊话音档**无现成成表可循，系在西安话、渭南话、临潼话、华县话等音档底本上，参考知乎关于南郊、东郊平翘舌分合的讨论，并与本人及家人日常读音逐字核对整理而成，**仅供参考**。
 - [wugniu_suwu](https://github.com/SiqYin/wugniu_suwu) 与 [bepemefeve_flypy](https://github.com/SiqYin/bepemefeve_flypy) —— 本方案配置结构、图例版式与文档体例的参照。
+- [fcitx5-jianjia（蒹葭西安话输入法）](https://github.com/SiqYin/fcitx5-jianjia)（[最新 Release](https://github.com/SiqYin/fcitx5-jianjia/releases/latest)）与 [android-xinganhua](https://github.com/SiqYin/android-xinganhua) —— 本方案在安卓端的独立一体直装版与分体直装版；[xinganhua-ziyencaxin](https://github.com/SiqYin/xinganhua-ziyencaxin) —— 在线字音查询站。
 
 ---
 
